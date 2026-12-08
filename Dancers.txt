@@ -1,0 +1,29 @@
+# Name | Availability | Preferences (best first) | Max dances
+Olivia Shniderman   | Mon 3:30, Mon 4:15, Mon 5:00, Mon 5:45, 
+Tue 3:30, Tue 4:15, Tue 5:00, Tue 5:45, Wed 3:30, 
+Wed 4:15, Wed 5:00, Wed 5:45, Thu 3:30, Thu 4:15, 
+Thu 5:00, Thu 5:45 | Home, Otherside, Hope, Wait for Me | 3
+Allie Sanger   | Mon 3:30, Mon 4:15, Mon 5:00, Mon 5:45, 
+Tue 3:30, Tue 4:15, Tue 5:00, Tue 5:45, Wed 3:30, 
+Wed 4:15, Wed 5:00, Wed 5:45, Thu 3:30, Thu 4:15, 
+Thu 5:00, Thu 5:45 | Hope, Nate Growing Up, Seven Nation Army, Hope | 3
+Hailey Brodsky  | Mon 3:30, Mon 4:15, Mon 5:00, Mon 5:45, 
+Tue 3:30, Tue 4:15, Tue 5:00, Tue 5:45, Wed 3:30, 
+Wed 4:15, Wed 5:00, Wed 5:45, Thu 3:30, Thu 4:15, 
+Thu 5:00, Thu 5:45 | Otherside, Seven Nation Army, Nate Growing Up, What About Us | 3
+Maya Wallach   | Mon 3:30, Mon 4:15, Mon 5:00, Mon 5:45, 
+Tue 3:30, Tue 4:15, Tue 5:00, Tue 5:45, Wed 3:30, 
+Wed 4:15, Wed 5:00, Wed 5:45, Thu 3:30, Thu 4:15, 
+Thu 5:00, Thu 5:45 | Wait For Me, Home, Smooth Criminal, Otherside | 3
+Aubrey Gordon   | Mon 3:30, Mon 4:15, Mon 5:00, Mon 5:45, 
+Tue 3:30, Tue 4:15, Tue 5:00, Tue 5:45, Wed 3:30, 
+Wed 4:15, Wed 5:00, Wed 5:45, Thu 3:30, Thu 4:15, 
+Thu 5:00, Thu 5:45 | Otherside, My Love, Seven Nation Army, What About Us | 3
+Sydney Perlman  | Mon 3:30, Mon 4:15, Mon 5:00, Mon 5:45, 
+Tue 3:30, Tue 4:15, Tue 5:00, Tue 5:45, Wed 3:30, 
+Wed 4:15, Wed 5:00, Wed 5:45, Thu 3:30, Thu 4:15, 
+Thu 5:00, Thu 5:45 | Otherside, Hope, Nate Growing Up, My Love | 3
+Noa Chalmers  | Mon 3:30, Mon 4:15, Mon 5:00, Mon 5:45, 
+Tue 3:30, Tue 4:15, Tue 5:00, Tue 5:45, Wed 3:30, 
+Wed 4:15, Wed 5:00, Wed 5:45, Thu 3:30, Thu 4:15, 
+Thu 5:00, Thu 5:45 | Hope, Smooth Criminal, My Love, Otherside | 3
